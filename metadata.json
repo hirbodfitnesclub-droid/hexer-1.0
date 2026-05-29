@@ -1,0 +1,9 @@
+{
+  "name": "hexer 1.0",
+  "description": "یک اپلیکیشن شخصی برای مدیریت ایده‌ها، یادداشت‌ها و کارهای روزمره با کمک هوش مصنوعی مرکزی. طراحی شده برای زبان فارسی و کاملا راست‌چین.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
